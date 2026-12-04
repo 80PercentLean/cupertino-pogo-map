@@ -1,5 +1,19 @@
 # Central Park POI History
 
+## 12-3-2026
+
+### PokeStops Created 🆕
+
+- City of Santa Clara Parks Service Center (961e7636ce1f366f9702874a18df3a16.16)
+
+### PokeStops Upgraded To Gym 🆕
+
+- Tennis Court Rules (0df7306a736d3ae2aa92e5c9c18f927b.16)
+
+### Gyms Removed 🗑️
+
+- Fatjo Sports Center (81c6d9becee94923899d4463584b9a90.16)
+
 ## 11-13-2026
 
 ### PokeStops Created 🆕

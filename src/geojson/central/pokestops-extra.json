@@ -1,17 +1,6 @@
 {
   "features": [
     {
-      "id": "0df7306a736d3ae2aa92e5c9c18f927b.16",
-      "properties": {
-        "name": "Tennis Court Rules",
-        "type": "pokestop",
-        "source": "Wayfarer",
-        "submitter": "80PercentLean",
-        "submitted": "2026-07-26T08:00:00Z",
-        "created": "2026-08-12T08:00:00Z"
-      }
-    },
-    {
       "id": "13318978d04034eba37844834edbee16.16",
       "properties": {
         "name": "Tennis Court 5 at Santa Clara Tennis Center",
@@ -284,7 +273,7 @@
       "id": "b2bcb02bea8335b7b058848ace9d6fe9.16",
       "properties": {
         "name": "Santa Clara Lawn Bowling Green",
-        "type": "powerspot",
+        "type": "pokestop",
         "source": "Wayfarer",
         "submitter": "80PercentLean",
         "submitted": "2026-10-03T08:00:00Z",

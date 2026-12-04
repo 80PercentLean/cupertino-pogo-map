@@ -1,6 +1,18 @@
 {
   "features": [
     {
+      "id": "0df7306a736d3ae2aa92e5c9c18f927b.16",
+      "properties": {
+        "name": "Tennis Court Rules",
+        "type": "gym",
+        "source": "Wayfarer",
+        "submitter": "80PercentLean",
+        "submitted": "2026-07-26T08:00:00Z",
+        "created": "2026-08-12T08:00:00Z",
+        "converted": "2026-11-15T08:00:00Z"
+      }
+    },
+    {
       "id": "1a38ef12079349a88de4e4f919f3f20c.16",
       "properties": {
         "checked": "2026-11-05T08:00:00Z",
@@ -61,6 +73,27 @@
         "created": "2026-06-19T08:00:00Z",
         "converted": "2026-09-04T08:00:00Z"
       }
+    },
+    {
+      "id": "81c6d9becee94923899d4463584b9a90.16",
+      "properties": {
+        "checked": "2026-11-13T08:00:00Z",
+        "name": "Fatjo Sports Center",
+        "type": "gym",
+        "removed": "2026-11-07T08:00:00Z",
+        "marker-color": "#ff2600",
+        "marker-size": "large",
+        "marker-symbol": "circle",
+        "source": "Wayfarer",
+        "isCommunityContributed": true,
+        "l14Id": "808fca69",
+        "photo": "81c6d9becee94923899d4463584b9a90.16.jpg"
+      },
+      "geometry": {
+        "coordinates": [-121.973325, 37.344037],
+        "type": "Point"
+      },
+      "type": "Feature"
     },
     {
       "id": "9e9fd7bcdaf54c5c8af161027405a760.11",
