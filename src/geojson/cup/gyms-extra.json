@@ -220,14 +220,14 @@
       "properties": {
         "name": "Whole Foods Cupertino Mural",
         "type": "gym",
-        "removed": "2025-10-02T08:00:00Z",
         "photo": "removed-1d25b691-94b5-4469-9436-7468373af0a7.jpg",
         "source": "Wayfarer",
         "isCommunityContributed": false,
         "ingress": true,
         "marker-color": "#ff2600",
         "marker-size": "large",
-        "marker-symbol": "circle"
+        "marker-symbol": "circle",
+        "removed": "2025-10-02T08:00:00Z"
       },
       "geometry": {
         "coordinates": [-122.04, 37.323946],
@@ -240,14 +240,14 @@
       "properties": {
         "name": "Lion Fountain",
         "type": "gym",
-        "removed": "2025-11-25T08:00:00Z",
         "photo": "removed-5173f894-ef7c-466c-81b1-7027ffe7ac0d.jpg",
         "source": "Wayfarer",
         "isCommunityContributed": false,
         "ingress": true,
         "marker-color": "#ff2600",
         "marker-size": "large",
-        "marker-symbol": "circle"
+        "marker-symbol": "circle",
+        "removed": "2025-11-25T08:00:00Z"
       },
       "geometry": {
         "coordinates": [-122.038722, 37.322493],

@@ -198,14 +198,14 @@
         "checked": "2026-08-11T08:00:00Z",
         "name": "Central Park Vertical Fountain",
         "type": "pokestop",
-        "removed": "2026-08-17T08:00:00Z",
         "marker-color": "#00fcff",
         "marker-size": "medium",
         "marker-symbol": "circle",
         "source": "Wayfarer",
         "isCommunityContributed": true,
         "l14Id": "808fca67",
-        "photo": "93f4307ec8a448f2961bf48ec8400212.16.jpg"
+        "photo": "93f4307ec8a448f2961bf48ec8400212.16.jpg",
+        "removed": "2026-08-17T08:00:00Z"
       },
       "geometry": {
         "coordinates": [-121.975067, 37.341442],

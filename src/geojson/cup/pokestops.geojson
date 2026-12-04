@@ -28,14 +28,14 @@
       "properties": {
         "name": "Labyrinth",
         "type": "pokestop",
-        "removed": true,
         "photo": "01f1375e1a94405b9ef91801bdd4cc64.16.jpg",
         "source": "Wayfarer",
         "isCommunityContributed": false,
         "ingress": true,
         "marker-color": "#00fcff",
         "marker-size": "medium",
-        "marker-symbol": "circle"
+        "marker-symbol": "circle",
+        "removed": true
       },
       "geometry": {
         "coordinates": [-122.040229, 37.314784],
@@ -174,14 +174,14 @@
       "properties": {
         "name": "Wooden Cross",
         "type": "pokestop",
-        "removed": true,
         "photo": "10ec8f606f9a491fb30084a03915fb20.16.jpg",
         "source": "Wayfarer",
         "isCommunityContributed": false,
         "ingress": true,
         "marker-color": "#00fcff",
         "marker-size": "medium",
-        "marker-symbol": "circle"
+        "marker-symbol": "circle",
+        "removed": true
       },
       "geometry": {
         "coordinates": [-122.040493, 37.314829],
@@ -217,14 +217,14 @@
       "properties": {
         "name": "St. Jude's Episcipal Church Bell",
         "type": "pokestop",
-        "removed": true,
         "photo": "1515a371f31444da8d6797b891f67546.16.jpg",
         "source": "Wayfarer",
         "isCommunityContributed": false,
         "ingress": true,
         "marker-color": "#00fcff",
         "marker-size": "medium",
-        "marker-symbol": "circle"
+        "marker-symbol": "circle",
+        "removed": true
       },
       "geometry": {
         "coordinates": [-122.040829, 37.314948],
@@ -237,14 +237,14 @@
       "properties": {
         "name": "St Jude Church",
         "type": "pokestop",
-        "removed": true,
         "photo": "1565064eabd245b89485f0bb975a2626.16.jpg",
         "source": "Wayfarer",
         "isCommunityContributed": false,
         "ingress": true,
         "marker-color": "#00fcff",
         "marker-size": "medium",
-        "marker-symbol": "circle"
+        "marker-symbol": "circle",
+        "removed": true
       },
       "geometry": {
         "coordinates": [-122.041255, 37.315454],
@@ -3063,14 +3063,14 @@
       "properties": {
         "name": "Bless the Children Murals",
         "type": "pokestop",
-        "removed": true,
         "photo": "db3d3c7771814b1abdfc305ddd001a04.16.jpg",
         "source": "Wayfarer",
         "isCommunityContributed": false,
         "ingress": true,
         "marker-color": "#00fcff",
         "marker-size": "medium",
-        "marker-symbol": "circle"
+        "marker-symbol": "circle",
+        "removed": true
       },
       "geometry": {
         "coordinates": [-122.040684, 37.315183],
