@@ -128,6 +128,17 @@
       }
     },
     {
+      "id": "4c180b23ffde3aeaaff0b13911059612.16",
+      "properties": {
+        "name": "Mural of Peace",
+        "type": "powerspot",
+        "source": "Wayfarer",
+        "submitter": "80PercentLean",
+        "submitted": "2025-11-03T08:00:00Z",
+        "created": "2025-11-09T08:00:00Z"
+      }
+    },
+    {
       "id": "4e85e7bae0d641f5a8944aca10a21163.16",
       "properties": {
         "name": "DeAnza Mosaics",
@@ -224,15 +235,6 @@
         "type": "powerspot",
         "source": "Wayfarer",
         "ingress": true
-      }
-    },
-    {
-      "id": "7111a6ff48a94bed86b53d5db95eb105.23",
-      "properties": {
-        "name": "Nina Piano Lessons",
-        "type": "powerspot",
-        "source": "Wayfarer",
-        "isHidden": true
       }
     },
     {
@@ -382,6 +384,26 @@
         "source": "Wayfarer",
         "isHidden": true
       }
+    },
+    {
+      "id": "902a64f8f1894d8c9f3960920c9f607e.23",
+      "properties": {
+        "checked": "2026-11-08T08:00:00Z",
+        "name": "Henna Bash",
+        "type": "powerspot",
+        "marker-color": "#ff40ff",
+        "marker-size": "small",
+        "marker-symbol": "circle",
+        "source": "Wayfarer",
+        "isCommunityContributed": false,
+        "l14Id": "808fb451",
+        "removed": "2026-11-11T08:00:00Z"
+      },
+      "geometry": {
+        "coordinates": [-122.048149, 37.316145],
+        "type": "Point"
+      },
+      "type": "Feature"
     },
     {
       "id": "94075bfb3c564c9e9d8086c3f09abd99.23",
@@ -638,6 +660,17 @@
         "type": "powerspot",
         "source": "Wayfarer",
         "ingress": true
+      }
+    },
+    {
+      "id": "e48d303303c93d898c9ab275aafe1f8a.16",
+      "properties": {
+        "name": "Kubik",
+        "type": "powerspot",
+        "source": "Wayfarer",
+        "submitter": "80PercentLean",
+        "submitted": "2025-11-03T08:00:00Z",
+        "created": "2025-11-10T08:00:00Z"
       }
     },
     {

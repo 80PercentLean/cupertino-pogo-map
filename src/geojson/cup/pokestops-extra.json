@@ -156,6 +156,17 @@
       }
     },
     {
+      "id": "16538bf05eba3b7aacf7433cc4e497f6.16",
+      "properties": {
+        "name": "De Anza Athletic Plaques",
+        "type": "pokestop",
+        "source": "Wayfarer",
+        "submitter": "80PercentLean",
+        "submitted": "2026-11-03T08:00:00Z",
+        "created": "2026-11-08T08:00:00Z"
+      }
+    },
+    {
       "id": "16546224ea454a90a56455092d0f9cbe.16",
       "properties": {
         "name": "Class of Muralists",
@@ -381,17 +392,6 @@
       }
     },
     {
-      "id": "48967e1279453816b51dafb341bbf7b2.16",
-      "properties": {
-        "name": "Glenbrook West Community Pool",
-        "type": "pokestop",
-        "source": "Wayfarer",
-        "submitter": "80PercentLean",
-        "submitted": "2026-07-17T08:00:00Z",
-        "created": "2026-07-22T08:00:00Z"
-      }
-    },
-    {
       "id": "49126ef8b5fc350abb212c7e28a22475.16",
       "properties": {
         "name": "Quinoa Playground at the Community Center",
@@ -421,6 +421,17 @@
       }
     },
     {
+      "id": "52ffe72787f43b4e8e0818cc0e7f0dbc.16",
+      "properties": {
+        "name": "De Anza Athletics East Pool Sign",
+        "type": "pokestop",
+        "source": "Wayfarer",
+        "submitter": "80PercentLean",
+        "submitted": "2026-11-04T08:00:00Z",
+        "created": "2026-11-09T08:00:00Z"
+      }
+    },
+    {
       "id": "545800591d1442b98f159dc76145505a.11",
       "properties": {
         "name": "Time Graffiti",
@@ -438,6 +449,17 @@
         "submitter": "80PercentLean",
         "submitted": "2026-08-10T08:00:00Z",
         "created": "2026-10-11T08:00:00Z"
+      }
+    },
+    {
+      "id": "569c19784ca632c787024290aa839738.16",
+      "properties": {
+        "name": "Media & Learning Center",
+        "type": "pokestop",
+        "source": "Wayfarer",
+        "submitter": "80PercentLean",
+        "submitted": "2026-11-05T08:00:00Z",
+        "created": "2026-11-10T08:00:00Z"
       }
     },
     {
@@ -738,6 +760,17 @@
         "submitter": "80PercentLean",
         "submitted": "2019-12-19T08:00:00Z",
         "created": "2020-04-03T08:00:00Z"
+      }
+    },
+    {
+      "id": "8f9806a00efe3c7e8d7c77d1aa37ab10.16",
+      "properties": {
+        "name": "De Anza Skull Collection",
+        "type": "pokestop",
+        "source": "Wayfarer",
+        "submitter": "80PercentLean",
+        "submitted": "2026-11-05T08:00:00Z",
+        "created": "2026-11-18T08:00:00Z"
       }
     },
     {
@@ -1233,6 +1266,18 @@
         "submitted": "2026-03-17T08:00:00Z",
         "created": "2026-03-20T08:00:00Z",
         "isHidden": true
+      }
+    },
+    {
+      "id": "eb787688e827374b9cb879844b7c0e53.16",
+      "properties": {
+        "checked": "2026-12-03T08:00:00Z",
+        "name": "De Anza Human Evolution Exhibit",
+        "type": "pokestop",
+        "source": "Wayfarer",
+        "submitter": "80PercentLean",
+        "submitted": "2026-11-05T08:00:00Z",
+        "created": "2026-11-29T08:00:00Z"
       }
     },
     {

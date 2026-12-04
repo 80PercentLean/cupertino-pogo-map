@@ -1,5 +1,29 @@
 # Memorial Park/De Anza College POI History
 
+## 12-03-2026
+
+### PokeStops Created 🆕
+
+- De Anza Athletic Plaques (16538bf05eba3b7aacf7433cc4e497f6.16)
+- Casa Tennis Court (2fd7c91eb5cc32ae82772240fda95771.16)
+- De Anza Athletics East Pool Sign (52ffe72787f43b4e8e0818cc0e7f0dbc.16)
+- Media & Learning Center (569c19784ca632c787024290aa839738.16)
+- De Anza Skull Collection (8f9806a00efe3c7e8d7c77d1aa37ab10.16)
+- De Anza Human Evolution Exhibit (eb787688e827374b9cb879844b7c0e53.16)
+
+### Power Spots Created 🆕
+
+- Mural of Peace (4c180b23ffde3aeaaff0b13911059612.16)
+- Kubik (e48d303303c93d898c9ab275aafe1f8a.16)
+
+### PokeStops Upgraded To Gym 🆕
+
+- Glenbrook West Community Pool (48967e1279453816b51dafb341bbf7b2.16)
+
+### Power Spots Removed 🗑️
+
+- Henna Bash (902a64f8f1894d8c9f3960920c9f607e.23)
+
 ## 11-09-2026
 
 ### Power Spots Created 🆕
