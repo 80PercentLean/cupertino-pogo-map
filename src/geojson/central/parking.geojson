@@ -4,19 +4,35 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Central Park Library Garage",
+        "name": "Community Recreation Center Parking Lot",
         "type": "parking",
-        "subtype": "free",
-        "desc": "<p>Free parking during the following times:</p><p><span class=\"font-bold\">Mon:</span> 9:45am–6:15pm<br/><span class=\"font-bold\">Tue–Thu:</span> 9:45am–7:15pm<br/><span class=\"font-bold\">Fri:</span> 9:45am–6:15pm<br/><span class=\"font-bold\">Sat:</span> 9:45am–5:15pm<br/><span class=\"font-bold\">Sun:</span> 12:45am–5:15pm</p><p class=\"popup-txt-alert\">Closed Holidays</p>",
+        "desc": "<p>Free parking during Central Park's open hours.</p>",
         "marker-color": "#00f",
         "marker-size": "medium",
         "marker-symbol": "circle"
       },
       "geometry": {
-        "coordinates": [-121.97333693504335, 37.341027011813],
+        "coordinates": [-121.97663336992265, 37.343505957653676],
         "type": "Point"
       },
-      "id": "parking-246f811c-1c5c-4c12-8f9b-a165878ceb18"
+      "id": "parking-crc-lot"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fatjo Sports Center Parking Lot",
+        "type": "parking",
+        "subtype": "free",
+        "desc": "<p>Free parking during Central Park's open hours.</p>",
+        "marker-color": "#00f",
+        "marker-size": "medium",
+        "marker-symbol": "circle"
+      },
+      "geometry": {
+        "coordinates": [-121.97322964668275, 37.34359231945303],
+        "type": "Point"
+      },
+      "id": "parking-fatjo-lot"
     },
     {
       "type": "Feature",
@@ -33,143 +49,7 @@
         "coordinates": [-121.97557389736177, 37.33885613440144],
         "type": "Point"
       },
-      "id": "parking-2a0d7efc-3212-477c-a7e7-22747ada271c"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "name": "Santa Clara Sports Center Parking Lot",
-        "type": "parking",
-        "subtype": "free",
-        "desc": "<p>Free parking during Central Park's open hours.</p><p>This is a great parking lot for Max Battle events as it is close to the Santa Clara Tennis Center meetup spot where our guided Max Battle groups start.</p>",
-        "marker-color": "#00f",
-        "marker-size": "medium",
-        "marker-symbol": "circle"
-      },
-      "geometry": {
-        "coordinates": [-121.97322964668275, 37.344957035935764],
-        "type": "Point"
-      },
-      "id": "parking-2b68de9c-80fb-47d8-8b63-26a7efef6cc3"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "name": "Central Park Library Lower Parking Lot",
-        "type": "parking",
-        "subtype": "free",
-        "desc": "<p>Free parking during Central Park's open hours.</p>",
-        "marker-color": "#00f",
-        "marker-size": "medium",
-        "marker-symbol": "circle"
-      },
-      "geometry": {
-        "coordinates": [-121.97356492280963, 37.33996717085717],
-        "type": "Point"
-      },
-      "id": "parking-45062295-f84e-4576-ae86-5236d3398e2b"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "name": "Fatjo Sports Center Parking Lot",
-        "type": "parking",
-        "subtype": "free",
-        "desc": "<p>Free parking during Central Park's open hours.</p><p>This is a great parking lot for Max Battle events as it is close to the Santa Clara Tennis Center meetup spot where our guided Max Battle groups start.</p>",
-        "marker-color": "#00f",
-        "marker-size": "medium",
-        "marker-symbol": "circle"
-      },
-      "geometry": {
-        "coordinates": [-121.97322964668275, 37.34359231945303],
-        "type": "Point"
-      },
-      "id": "parking-5b1be74d-a3e0-49eb-acaa-1c8085ec5809"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "name": "Homestead Road Street Parking C",
-        "type": "parking",
-        "subtype": "conditionally-free",
-        "desc": "<p>Free street parking.</p><p class=\"popup-txt-alert\">Vehicles over 20 feet in length are not allowed to park here.</p>",
-        "marker-color": "#87ceeb",
-        "marker-size": "small",
-        "marker-symbol": "circle"
-      },
-      "geometry": {
-        "coordinates": [-121.97339057922365, 37.3395428037862],
-        "type": "Point"
-      },
-      "id": "parking-5f203cb2-0dc2-4cf7-b364-bbc88027031f"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "name": "Central Park Library Upper Parking Lot",
-        "type": "parking",
-        "subtype": "free",
-        "desc": "<p>Free parking during Central Park's open hours.</p>",
-        "marker-color": "#00f",
-        "marker-size": "medium",
-        "marker-symbol": "circle"
-      },
-      "geometry": {
-        "coordinates": [-121.97317332029344, 37.34065596255616],
-        "type": "Point"
-      },
-      "id": "parking-7d86bacf-8681-4062-afdc-f53214c845a7"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "name": "Community Recreation Center Parking Lot 🚫",
-        "type": "parking",
-        "subtype": "closed",
-        "desc": "<p class=\"popup-txt-alert\">This parking lot will be closed for another event happening at the Commmunity Recreation Center!</p><p>Please use other parking options.</p>",
-        "marker-color": "#00f",
-        "marker-size": "medium",
-        "marker-symbol": "circle"
-      },
-      "geometry": {
-        "coordinates": [-121.97663336992265, 37.343505957653676],
-        "type": "Point"
-      },
-      "id": "parking-83e2d6f6-e057-429d-90be-6703fe95bbce"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "name": "Pavilion Parking Lot",
-        "type": "parking",
-        "subtype": "free",
-        "desc": "<p>Free parking during Central Park's open hours.</p>",
-        "marker-color": "#87ceeb",
-        "marker-size": "small",
-        "marker-symbol": "circle"
-      },
-      "geometry": {
-        "coordinates": [-121.9765689969063, 37.33978377633681],
-        "type": "Point"
-      },
-      "id": "parking-a19ca39f-70bd-4e07-8fe2-e6720a2ff9ca"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "name": "Lawn Bowling Green Parking Lot",
-        "type": "parking",
-        "subtype": "free",
-        "desc": "<p>Free parking during Central Park's open hours.</p><p>This is a great parking lot for Max Battle events as it is close to the Santa Clara Tennis Center meetup spot where our guided Max Battle groups start.</p>",
-        "marker-color": "#00f",
-        "marker-size": "medium",
-        "marker-symbol": "circle"
-      },
-      "geometry": {
-        "coordinates": [-121.97322964668275, 37.34155159556527],
-        "type": "Point"
-      },
-      "id": "parking-baf35f8d-705b-44e4-ada6-37e05657f1e8"
+      "id": "parking-homestead-st-a"
     },
     {
       "type": "Feature",
@@ -186,7 +66,24 @@
         "coordinates": [-121.9744446873665, 37.339205867419174],
         "type": "Point"
       },
-      "id": "parking-c61653c7-6df1-4003-a9a7-a6e3369afd25"
+      "id": "parking-homestead-st-b"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Homestead Road Street Parking C",
+        "type": "parking",
+        "subtype": "conditionally-free",
+        "desc": "<p>Free street parking.</p><p class=\"popup-txt-alert\">Vehicles over 20 feet in length are not allowed to park here.</p>",
+        "marker-color": "#87ceeb",
+        "marker-size": "small",
+        "marker-symbol": "circle"
+      },
+      "geometry": {
+        "coordinates": [-121.97339057922365, 37.3395428037862],
+        "type": "Point"
+      },
+      "id": "parking-homestead-st-c"
     },
     {
       "type": "Feature",
@@ -203,7 +100,126 @@
         "coordinates": [-121.97264358401301, 37.34003860929913],
         "type": "Point"
       },
-      "id": "parking-d6f813b7-486c-4e19-96dd-263ede9b76ec"
+      "id": "parking-las-palmas-dr"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lawn Bowling Green Parking Lot",
+        "type": "parking",
+        "subtype": "free",
+        "desc": "<p>Free parking during Central Park's open hours.</p>",
+        "marker-color": "#00f",
+        "marker-size": "medium",
+        "marker-symbol": "circle"
+      },
+      "geometry": {
+        "coordinates": [-121.97322964668275, 37.34155159556527],
+        "type": "Point"
+      },
+      "id": "parking-lawn-bowling-green-lot"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Central Park Library Garage",
+        "type": "parking",
+        "subtype": "free",
+        "desc": "<p>Free parking during the following times:</p><p><span class=\"font-bold\">Mon:</span> 9:45am–6:15pm<br/><span class=\"font-bold\">Tue–Thu:</span> 9:45am–7:15pm<br/><span class=\"font-bold\">Fri:</span> 9:45am–6:15pm<br/><span class=\"font-bold\">Sat:</span> 9:45am–5:15pm<br/><span class=\"font-bold\">Sun:</span> 12:45am–5:15pm</p><p class=\"popup-txt-alert\">Closed Holidays</p>",
+        "marker-color": "#00f",
+        "marker-size": "medium",
+        "marker-symbol": "circle"
+      },
+      "geometry": {
+        "coordinates": [-121.97333693504335, 37.341027011813],
+        "type": "Point"
+      },
+      "id": "parking-library-garage"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Central Park Library Lower Parking Lot",
+        "type": "parking",
+        "subtype": "free",
+        "desc": "<p>Free parking during Central Park's open hours.</p>",
+        "marker-color": "#00f",
+        "marker-size": "medium",
+        "marker-symbol": "circle"
+      },
+      "geometry": {
+        "coordinates": [-121.97356492280963, 37.33996717085717],
+        "type": "Point"
+      },
+      "id": "parking-library-lower-lot"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Central Park Library Upper Parking Lot",
+        "type": "parking",
+        "subtype": "free",
+        "desc": "<p>Free parking during Central Park's open hours.</p>",
+        "marker-color": "#00f",
+        "marker-size": "medium",
+        "marker-symbol": "circle"
+      },
+      "geometry": {
+        "coordinates": [-121.97317332029344, 37.34065596255616],
+        "type": "Point"
+      },
+      "id": "parking-library-upper-lot"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Patricia Drive Street Parking",
+        "type": "parking",
+        "subtype": "free",
+        "desc": "<p>Free street parking.</p>",
+        "marker-color": "#87ceeb",
+        "marker-size": "small",
+        "marker-symbol": "circle"
+      },
+      "geometry": {
+        "coordinates": [-121.97282731533052, 37.34145563539663],
+        "type": "Point"
+      },
+      "id": "parking-patricia-dr"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pavilion Parking Lot",
+        "type": "parking",
+        "subtype": "free",
+        "desc": "<p>Free parking during Central Park's open hours.</p>",
+        "marker-color": "#87ceeb",
+        "marker-size": "small",
+        "marker-symbol": "circle"
+      },
+      "geometry": {
+        "coordinates": [-121.9765689969063, 37.33978377633681],
+        "type": "Point"
+      },
+      "id": "parking-pavilion-lot"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Santa Clara Sports Center Parking Lot",
+        "type": "parking",
+        "subtype": "free",
+        "desc": "<p>Free parking during Central Park's open hours.</p>",
+        "marker-color": "#00f",
+        "marker-size": "medium",
+        "marker-symbol": "circle"
+      },
+      "geometry": {
+        "coordinates": [-121.97322964668275, 37.344957035935764],
+        "type": "Point"
+      },
+      "id": "parking-sports-center-lot"
     }
   ]
 }

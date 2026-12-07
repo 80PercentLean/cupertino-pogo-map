@@ -4,87 +4,19 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Softball Field Parking Lot",
-        "type": "parking",
-        "subtype": "conditionally-free",
-        "desc": "<p><span class=\"font-bold\">Mon–Fri:</span> <span class=\"popup-txt-warning\">Free for 2 hours from 8:00am–5:00pm.</span> Outside those hours, parking is free and unrestricted during Memorial Park's open hours.</p><p><span class=\"font-bold\">Sat–Sun:</span> Parking is completely free during Memorial Park's open hours.</p>",
-        "marker-color": "#00f",
-        "marker-size": "medium",
-        "marker-symbol": "circle"
-      },
-      "geometry": {
-        "coordinates": [-122.04581558704378, 37.32498172241592],
-        "type": "Point"
-      },
-      "id": "parking-9c7ee262-93d1-4fcb-a62f-c47c1438eef6"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "name": "Veterans Memorial Parking Lot",
-        "type": "parking",
-        "subtype": "conditionally-free",
-        "desc": "<p><span class=\"font-bold\">Mon–Sat:</span> <span class=\"popup-txt-alert\">A Senior Center parking permit is required from 8:00am–5:00pm.</span> Outside those hours, parking is free and unrestricted during Memorial Park's open hours.</p><p><span class=\"font-bold\">Sun:</span> Parking is completely free during Memorial Park's open hours.</p><p>This is a great parking lot for our quick Raid Hour group. Both gyms at the Veterans Memorial meetup spot are reachable from a parked vehicle.</p>",
-        "marker-color": "#00f",
-        "marker-size": "medium",
-        "marker-symbol": "circle"
-      },
-      "geometry": {
-        "coordinates": [-122.0458209514618, 37.32440939420156],
-        "type": "Point"
-      },
-      "id": "parking-757595d4-24e0-4328-975a-a0c5c0779f3e"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "name": "Senior Center Parking Lot",
-        "type": "parking",
-        "subtype": "conditionally-free",
-        "desc": "<p><span class=\"font-bold\">Mon–Sat:</span> <span class=\"popup-txt-alert\">A Senior Center parking permit is required from 8:00am–5:00pm.</span> Outside those hours, parking is free and unrestricted during Memorial Park's open hours.</p><p><span class=\"font-bold\">Sun:</span> Parking is completely free during Memorial Park's open hours.</p>",
-        "marker-color": "#00f",
-        "marker-size": "medium",
-        "marker-symbol": "circle"
-      },
-      "geometry": {
-        "coordinates": [-122.0457498729229, 37.32385020129667],
-        "type": "Point"
-      },
-      "id": "parking-590355e0-57b9-426b-80cb-8a1eda2c6ce7"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "name": "Quinlan Community Center Upper Parking Lot",
+        "name": "Alves Drive Street Parking",
         "type": "parking",
         "subtype": "free",
-        "desc": "<p>Free parking during Memorial Park's open hours.</p><p>This is a great parking lot for Raid Days & Raid Hours as it is close to the Quinlan Community Center gazebo meetup spot where our guided Raid groups start.</p>",
+        "desc": "<p>Free curbside parking.</p><p>This is a great parking option for Raid Days and our Raid Hour walking group as it is close to the Quinlan Community Center gazebo meetup spot.</p><p><span class=\"popup-txt-alert\">Please note that a small portion of the west end of the road does not allow parking at any time.</span></p>",
         "marker-color": "#00f",
         "marker-size": "medium",
         "marker-symbol": "circle"
       },
       "geometry": {
-        "coordinates": [-122.04204306006432, 37.3261377546718],
+        "coordinates": [-122.04268813133241, 37.32519821320473],
         "type": "Point"
       },
-      "id": "parking-bb1c1e5e-3d75-46e5-92ea-a23114c2afa9"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "name": "Quinlan Community Center Lower Parking Lot",
-        "type": "parking",
-        "subtype": "free",
-        "desc": "<p>Free parking during Memorial Park's open hours.</p><p>This is a great parking lot for Raid Days and our Raid Hour walking group as it is close to the Quinlan Community Center gazebo meetup spot.</p>",
-        "marker-color": "#00f",
-        "marker-size": "medium",
-        "marker-symbol": "circle"
-      },
-      "geometry": {
-        "coordinates": [-122.04204037785532, 37.32549449844886],
-        "type": "Point"
-      },
-      "id": "parking-a6914969-7857-42be-8a8a-4e3caffe0f0e"
+      "id": "parking-alves-dr"
     },
     {
       "type": "Feature",
@@ -101,26 +33,8 @@
         "coordinates": [-122.04361215233804, 37.32537737752381],
         "type": "Point"
       },
-      "id": "parking-a991809c-f34e-4702-b331-ac3a3ca60e5a"
+      "id": "parking-alves-dr-lot"
     },
-    {
-      "type": "Feature",
-      "properties": {
-        "name": "Alves Drive Street Parking",
-        "type": "parking",
-        "subtype": "free",
-        "desc": "<p>Free curbside parking.</p><p>This is a great parking option for Raid Days and our Raid Hour walking group as it is close to the Quinlan Community Center gazebo meetup spot.</p><p><span class=\"popup-txt-alert\">Please note that a small portion of the west end of the road does not allow parking at any time.</span></p>",
-        "marker-color": "#00f",
-        "marker-size": "medium",
-        "marker-symbol": "circle"
-      },
-      "geometry": {
-        "coordinates": [-122.04268813133241, 37.32519821320473],
-        "type": "Point"
-      },
-      "id": "parking-45431288-6390-4b87-9e9b-5a0b58e73442"
-    },
-
     {
       "type": "Feature",
       "properties": {
@@ -136,7 +50,7 @@
         "coordinates": [-122.04810619354248, 37.324200004178444],
         "type": "Point"
       },
-      "id": "parking-172c47e3-cffd-496c-87af-e773518f1cfb"
+      "id": "parking-mary-ave-lower"
     },
     {
       "type": "Feature",
@@ -153,7 +67,7 @@
         "coordinates": [-122.0499622821808, 37.32585301406035],
         "type": "Point"
       },
-      "id": "parking-c7f42f83-9e99-44be-a67b-0a549d3416fc"
+      "id": "parking-mary-ave-middle"
     },
     {
       "type": "Feature",
@@ -170,7 +84,92 @@
         "coordinates": [-122.05050811171532, 37.32789096522269],
         "type": "Point"
       },
-      "id": "parking-52242a21-e7a2-499c-ad20-c1fed8f91100"
+      "id": "parking-mary-ave-upper"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Quinlan Community Center Lower Parking Lot",
+        "type": "parking",
+        "subtype": "free",
+        "desc": "<p>Free parking during Memorial Park's open hours.</p><p>This is a great parking lot for Raid Days and our Raid Hour walking group as it is close to the Quinlan Community Center gazebo meetup spot.</p>",
+        "marker-color": "#00f",
+        "marker-size": "medium",
+        "marker-symbol": "circle"
+      },
+      "geometry": {
+        "coordinates": [-122.04204037785532, 37.32549449844886],
+        "type": "Point"
+      },
+      "id": "parking-quinlan-lower-lot"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Quinlan Community Center Upper Parking Lot",
+        "type": "parking",
+        "subtype": "free",
+        "desc": "<p>Free parking during Memorial Park's open hours.</p><p>This is a great parking lot for Raid Days and our Raid Hour walking group as it is close to the Quinlan Community Center gazebo meetup spot.</p>",
+        "marker-color": "#00f",
+        "marker-size": "medium",
+        "marker-symbol": "circle"
+      },
+      "geometry": {
+        "coordinates": [-122.04204306006432, 37.3261377546718],
+        "type": "Point"
+      },
+      "id": "parking-quinlan-upper-lot"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Senior Center Parking Lot",
+        "type": "parking",
+        "subtype": "conditionally-free",
+        "desc": "<p><span class=\"font-bold\">Mon–Sat:</span> <span class=\"popup-txt-alert\">A Senior Center parking permit is required from 8:00am–5:00pm.</span> Outside those hours, parking is free and unrestricted during Memorial Park's open hours.</p><p><span class=\"font-bold\">Sun:</span> Parking is completely free during Memorial Park's open hours.</p>",
+        "marker-color": "#00f",
+        "marker-size": "medium",
+        "marker-symbol": "circle"
+      },
+      "geometry": {
+        "coordinates": [-122.0457498729229, 37.32385020129667],
+        "type": "Point"
+      },
+      "id": "parking-senior-center-lot"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Softball Field Parking Lot",
+        "type": "parking",
+        "subtype": "conditionally-free",
+        "desc": "<p><span class=\"font-bold\">Mon–Fri:</span> <span class=\"popup-txt-warning\">Free for 2 hours from 8:00am–5:00pm.</span> Outside those hours, parking is free and unrestricted during Memorial Park's open hours.</p><p><span class=\"font-bold\">Sat–Sun:</span> Parking is completely free during Memorial Park's open hours.</p>",
+        "marker-color": "#00f",
+        "marker-size": "medium",
+        "marker-symbol": "circle"
+      },
+      "geometry": {
+        "coordinates": [-122.04581558704378, 37.32498172241592],
+        "type": "Point"
+      },
+      "id": "parking-softball-field-lot"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Veterans Memorial Parking Lot",
+        "type": "parking",
+        "subtype": "conditionally-free",
+        "desc": "<p><span class=\"font-bold\">Mon–Sat:</span> <span class=\"popup-txt-alert\">A Senior Center parking permit is required from 8:00am–5:00pm.</span> Outside those hours, parking is free and unrestricted during Memorial Park's open hours.</p><p><span class=\"font-bold\">Sun:</span> Parking is completely free during Memorial Park's open hours.</p><p>This is a great parking lot for our quick Raid Hour group. Both gyms at the Veterans Memorial meetup spot are reachable from a parked vehicle.</p>",
+        "marker-color": "#00f",
+        "marker-size": "medium",
+        "marker-symbol": "circle"
+      },
+      "geometry": {
+        "coordinates": [-122.0458209514618, 37.32440939420156],
+        "type": "Point"
+      },
+      "id": "parking-veterans-memorial-lot"
     }
   ]
 }
