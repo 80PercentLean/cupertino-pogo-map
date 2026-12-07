@@ -1,5 +1,61 @@
 # Memorial Park/De Anza College POI History
 
+## 12-6-2026
+
+### PokeStops Created 🆕
+
+- De Anza Olympic Pool (24197794fea7351a95ce12505250b40b.16)
+- Glenbrook Meadow Rules Sign (3cedd1b227cf3b13be2f4a9c9db47ed3.16)
+
+### Power Spot Enabled Pool ✅
+
+- Abundant Life Assembly Of God (b07c979aee9a419b84141dfcb17e9dd2.23)
+- Aidens Gazebo at Memorial Park (83abb8e46af44228a9b285ddbc18fc68.16)
+- Amazing Vijay - Magician (cf952a982a40492581e2a96e91dd52fd.23)
+- Bicycle Rack (29a0dba42c2d4cac8def7f6cf3751afb.16)
+- Bleachers at Memorial Park (307b4313a9f93e70a83c0b7f03fb3e93.16)
+- BUILD 33 (6d451b8126474f96bfa4d153ebc80857.23)
+- Central Bulletin Board (12d8560dcb1337d8b5a89672556df9be.16)
+- Church of Jesus Christ of Latter Day Saints (c77335e81ae042c4945572f0afbad5a7.23)
+- Cupertino Campsite - Ambitious (175d1af2e58a331f8abb6ce07ff50cf1.16)
+- Cupertino Campsite - Dedicated (6f59eb65897a323d91f2e73aea4e5bff.16)
+- Cupertino Campsite - Selfless (65e0fa0d18a4366ca7cdc49f8f954531.16)
+- Cupertino Campsite - Social (3a3f7ff956e43a5fb0538ca1b27afa13.16)
+- Cupertino Historical Society (a973a46573844e84bfe3f06280c06603.12)
+- Cupertino Senior Center (b48fbca59ffb46c89329b05dcc43498d.23)
+- De Anza College Bookstore (e90df635338a46c0a747366e66e159f5.23)
+- De Anza College Pool (420ff8ff17bb46fa87aa7fb04ab24122.23)
+- De Anza College Stone (e89c02c00b574b2e98f6fac7f2d40e34.16)
+- De Anza Expedition (e168c5fe6bbe4d00af77d88a26bef382.16)
+- De Anza Instrument Music Building (5ac385a466373981bc0c0a14d30762ef.16)
+- DeAnza College Carving (ad5bd7b034df4bd683a7e484b9494944.16)
+- Genji Sushi (9b7e64790ff4472ab6acc815cfe09b6d.23)
+- Home Of Christ IN Cupertino (fd7bd22db5a04fef8794dc783dccb711.23)
+- La Vita É Una Fontana (9bc3e5e15754404da54b3d9d120db8d8.11)
+- Leaning Tower of DeAnza (89a9f12ca4a64c1ea910487437ff5660.16)
+- Lifetime Tennis (f0d0f13bcdf04299a8353029f0d5f3c0.23)
+- Lifetime Tennis Bulletin Board (0bd8617af5043ab7ad638c73aff5915d.16)
+- Made by TessS Embroidery (e038eb1f18bb418a96f5583f29421b78.23)
+- Magda Lattin Trinom (fd2196a55a8a4728b5783dfecd34c62e.11)
+- McClellan Terrace Apartments (b535f4f52bca4c2580005a4a094d253c.23)
+- Memorial Park (baaf219aafc744bdaed3bd74aeec80d8.23)
+- Memorial Park Picnic Area Sign (ad00c2d425553236b3e3dfb3b5c35367.16)
+- Memorial Park Softball Scoreboard (78cde712590f339ba828d0cebd4eae04.16)
+- Memorial Park Water Fountain (4f3aea5e10b24d9fa25d0cfc29aae42d.16)
+- MLC Fountain B (6bc7dd2ac69541b1b5a8e801fadab86a.16)
+- Northeast Bulletin Board (0fc1bd1fcabe30a4add34d6f4aadecad.16)
+- NW Entrance to Memorial Park (49dd51f3fbd03847bd1bf7eb59d37638.16)
+- Quad Mosaic - West (a51a102d011040e4967ef044b63e66d8.16)
+- Richard Kent Memorial (5713b98e832f48188235aa3c7d9293cd.16)
+- Shelf of Skulls (560f9f27a1444b8c8346d158317ecad0.16)
+- Shell (f8892be3cd144981ba72a8a2d742f11e.23)
+- Smoke-Free Memorial Park (ab73728e90553414907c188d0df79dde.16)
+- Tasty Pizza (50400199b0d849e991b5b3e3769652c4.23)
+- The Commons Entrance Sign (2e41444e74343603bf7303d73dcde267.16)
+- Toyokawa Stone Lantern (31f847990f104b1bb6ac8027ec45ba4c.11)
+- Turtle Sculpture (e6caf1f03e3b438d9efab4e86ceac208.11)
+- Two as One (47c77e0e74b44eaca46574a503484946.12)
+
 ## 12-03-2026
 
 ### PokeStops Created 🆕

@@ -249,6 +249,17 @@
       }
     },
     {
+      "id": "24197794fea7351a95ce12505250b40b.16",
+      "properties": {
+        "name": "De Anza Olympic Pool",
+        "type": "pokestop",
+        "source": "Wayfarer",
+        "submitter": "80PercentLean",
+        "submitted": "2026-12-01T08:00:00Z",
+        "created": "2026-12-03T08:00:00Z"
+      }
+    },
+    {
       "id": "25f0c7db17014a0695f064e748555b18.16",
       "properties": {
         "name": "Eyes Abstract",
@@ -332,6 +343,17 @@
         "subtype": "showcase",
         "source": "Wayfarer",
         "ingress": true
+      }
+    },
+    {
+      "id": "3cedd1b227cf3b13be2f4a9c9db47ed3.16",
+      "properties": {
+        "name": "Glenbrook Meadow Rules Sign",
+        "type": "pokestop",
+        "source": "Wayfarer",
+        "submitter": "80PercentLean",
+        "submitted": "2026-12-01T08:00:00Z",
+        "created": "2026-12-04T08:00:00Z"
       }
     },
     {
