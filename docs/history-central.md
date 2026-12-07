@@ -1,5 +1,40 @@
 # Central Park POI History
 
+## 12-6-2026
+
+### Power Spot Enabled Pool ✅
+
+- Basketball Courts at Central Park (32f738dc2e2e400bba6f81a3aef130fd.16)
+- BP (08afb072b12247658f96906d52d18f02.23)
+- Central Park Amphitheater (2f4aa8f8327e4e6992ac3be92d2c23a5.23)
+- Central Park Field Flagpole (f12d35072e9634448a35fefb3376fb6c.16)
+- Central Park Field Scoreboard (259d746144e63df4bfb166707e78dcf7.16)
+- Central Park Playground near Senior Center (229088f543c43bc98ab707657339e787.16)
+- Central Park Pond (0df134f5a6e839a9a8c1b27789a19a33.16)
+- City of Santa Clara Flag Poles (add438b86c814031bd874f6ae9b38a46.16)
+- Edmond D Pickett Jr. Memorial (9ab541eb79f84a27a2d363832026207b.16)
+- Ewha Dang (300c2aafb4824fdc8ca8d974f6628fb7.23)
+- Lifetime Activities - Santa Clara (b3df68e1cdb342628bbd44e9d56c8f52.23)
+- Outdoor Plaza at the Community Recreation Center (4b260aed8a2c3c1b8a2391f352cc1e0e.16)
+- Ross Dress for Less (aa4ca2addade47fe89fdae10a40269be.23)
+- Santa Clara Campsite - Empowering (96097a315972388f8fa7875aa67492b1.16)
+- Santa Clara Campsite - Genuine (76e7bb0095d1375c8fbc9c4383c6bf94.16)
+- Santa Clara Center Park Bridge (34378a83370241018d1ee79d241dd25f.16)
+- Santa Clara Central Park Bleachers (7095e2aef1d338c293647a9e38748baf.16)
+- Santa Clara Central Park Library Ceiling Artwork (c4a6136297513f5b87ad3adeb7f7c763.16)
+- Santa Clara Central Park Library Entrance Sign - II (8214bedcb77a343dacc9a72411fd4850.16)
+- Santa Clara Central Park Picnic Area (38df85549710366cbcdc394bd983f186.16)
+- Santa Clara Central Park Picnic Area (a434d900f631321ea3d4996535a6b36e.16)
+- Santa Clara Tennis Center (d58b402148b340e69a42680e71656854.23)
+- Santa Clara's Magical Bridge Playground (1cc912e1b0a23b378292ca2803c6d5e7.16)
+- Sarah's Cafe (4606a657770c40979fdfbd0bd8390ffc.23)
+- Sculpture in Magical Bridge Playground (3869613d27ac383a92c6fd56f711f859.16)
+- St Justin’s Parish Information Board (13af55b7fd443ab59f1561b68b78c614.16)
+- Starbucks (12e2cdf886ba4447b4befacaab5ced7c.23)
+- Taco Bell (5b661dcf54d34c658c410f2b850df826.23)
+- Tennis Court 10 at Central Park (cf797d64d3e5392eb79bbc9384a3465f.16)
+- Woodsborough Map (cf78b6b11d6f380ca1f7cda63e8c2cd0.16)
+
 ## 12-3-2026
 
 ### PokeStops Created 🆕
